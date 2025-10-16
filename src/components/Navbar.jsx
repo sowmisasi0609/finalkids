@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
-
+import logo from "../assets/images/logo.png";
 export default function Navbar() {
   const [open, setOpen] = useState(false);
   const location = useLocation();
@@ -22,7 +22,7 @@ export default function Navbar() {
         <div className="flex items-center">
           <Link to="/">
             <img
-              src="/src/assets/logo.png"
+              src={logo} 
               alt="logo"
               className="w-10 h-10 object-contain md:w-12 md:h-12"
             />

@@ -1,11 +1,11 @@
 import React from "react";
-
+import storytimeLaptop from "../assets/images/storytime-laptop.png";
 export default function StorytimeSection() {
   return (
     <section className="bg-[#F5F4ED]">
       <div className="max-w-7xl mx-auto px-6 md:px-8 py-16 md:py-20 flex flex-col md:flex-row items-center gap-8">
         <div className="md:w-1/2 flex justify-center md:justify-start">
-          <img src="/src/assets/storytime-laptop.png" alt="laptop" className="w-[280px] md:w-[420px]" />
+          <img src={storytimeLaptop} alt="laptop" className="w-[280px] md:w-[420px]" />
         </div>
 
         <div className="md:w-1/2 text-center md:text-left">

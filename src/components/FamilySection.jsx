@@ -1,5 +1,5 @@
 import React from "react";
-
+import familyImg from "../assets/images/family.svg";
 export default function FamilySection() {
   return (
     <section className="bg-white">
@@ -13,7 +13,7 @@ export default function FamilySection() {
         </div>
 
         <div className="md:w-1/2 flex justify-center md:justify-end">
-          <img src="/src/assets/family.svg" alt="family" className="w-[260px] md:w-[360px]" />
+          <img src={familyImg} alt="family" className="w-[260px] md:w-[360px]" />
         </div>
       </div>
     </section>

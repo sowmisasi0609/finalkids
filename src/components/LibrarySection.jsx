@@ -1,5 +1,5 @@
 import React from "react";
-
+import booksMap from "../assets/images/books-map.svg";
 export default function LibrarySection() {
   return (
     <section className="bg-white">
@@ -13,7 +13,7 @@ export default function LibrarySection() {
         </div>
 
         <div className="md:w-1/2 flex justify-center md:justify-end">
-          <img src="/src/assets/books-map.svg" alt="books map" className="w-[300px] md:w-[360px]" />
+          <img src={booksMap} alt="books map" className="w-[300px] md:w-[360px]" />
         </div>
       </div>
     </section>

@@ -1,5 +1,7 @@
 import React, { useState } from "react";
-
+import aboutVideo from "../assets/images/aboutvideo.png";
+import aboutBook from "../assets/images/aboutbook.svg";
+import aboutScreen from "../assets/images/aboutscreen.svg";
 export default function About() {
   const [playVideo, setPlayVideo] = useState(false);
 
@@ -37,7 +39,7 @@ export default function About() {
               >
                 {/* Thumbnail Image */}
                 <img
-                  src="src/assets/aboutvideo.png"
+                  src={aboutVideo}
                   alt="BookChat Video Thumbnail"
                   className="w-full h-full object-cover rounded-md group-hover:opacity-90 transition-all duration-300"
                 />
@@ -83,7 +85,7 @@ export default function About() {
           {/* --- Image --- */}
           <div className="flex justify-center">
             <img
-              src="src/assets/aboutbook.svg"
+              src={aboutBook}
               alt="Book collection"
               className="w-80 md:w-96"
             />
@@ -124,7 +126,7 @@ export default function About() {
           {/* --- Image --- */}
           <div className="flex justify-center">
             <img
-              src="src/assets/aboutscreen.svg"
+              src={aboutScreen}
               alt="Family reading together"
               className=" w-full max-w-md"
             />

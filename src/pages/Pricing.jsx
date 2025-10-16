@@ -1,5 +1,8 @@
 import React from "react";
 import { useNavigate } from "react-router-dom";
+import plan1 from "../assets/images/plan1.png";
+import plan2 from "../assets/images/plan2.png";
+import plan3 from "../assets/images/plan3.png";
 
 export default function Pricing() {
   const navigate = useNavigate();
@@ -140,7 +143,7 @@ export default function Pricing() {
       {/* 1 */}
       <div className="flex flex-col items-center text-center max-w-md">
         <img
-          src="src/assets/plan1.png"
+          src={plan1}
           alt="Bookshelves"
           className="w-30 mb-6 drop-shadow-lg"
         />
@@ -156,7 +159,7 @@ export default function Pricing() {
       {/* 2 */}
       <div className="flex flex-col items-center text-center max-w-md">
         <img
-          src="src/assets/plan2.png"
+          src={plan2}
           alt="Bookmark"
           className="w-30 mb-6 drop-shadow-lg"
         />
@@ -170,7 +173,7 @@ export default function Pricing() {
       {/* 3 */}
       <div className="flex flex-col items-center text-center max-w-md">
         <img
-          src="src/assets/plan3.png"
+          src={plan3}
           alt="Share with family"
           className="w-30 mb-6 drop-shadow-lg"
         />

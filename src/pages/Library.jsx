@@ -1,30 +1,50 @@
 import React from "react";
 import { useNavigate } from "react-router-dom";
+import b0 from "../assets/images/b0.png";
+import b1 from "../assets/images/b1.jpg";
+import b2 from "../assets/images/b2.jpg";
+import b3 from "../assets/images/b3.jpg";
+import b4 from "../assets/images/b4.jpg";
+import b5 from "../assets/images/b5.jpg";
+import b6 from "../assets/images/b6.jpg";
+import b7 from "../assets/images/b7.jpg";
+import b8 from "../assets/images/b8.jpg";
+import b9 from "../assets/images/b9.jpg";
+import b10 from "../assets/images/b10.jpg";
+import c1 from "../assets/images/c1.jpg";
+import c2 from "../assets/images/c2.jpg";
+import c3 from "../assets/images/c3.jpg";
+import c4 from "../assets/images/c4.jpg";
+import c5 from "../assets/images/c5.jpg";
+import c6 from "../assets/images/c6.jpg";
+import c7 from "../assets/images/c7.jpg";
+import c8 from "../assets/images/c8.jpg";
+import c9 from "../assets/images/c9.jpg";
 
 export default function Library() {
   const navigate = useNavigate();
 
   const books = [
-    { title: "I Like the Rain", img: "src/assets/b0.png" },
-    { title: "Kevin and Katie", img: "src/assets/b1.jpg" },
-    { title: "Library Lion", img: "src/assets/b2.jpg" },
-    { title: "The Universe", img: "src/assets/b3.jpg" },
-    { title: "Ricky", img: "src/assets/b4.jpg" },
-    { title: "The Wooden Camel", img: "src/assets/b5.jpg" },
-    { title: "Little White Fish", img: "src/assets/b6.jpg" },
-    { title: "Boats Afloat", img: "src/assets/b7.jpg" },
-    { title: "The Moon is La Luna", img: "src/assets/b8.jpg" },
-    { title: "Firefighters and What They Do", img: "src/assets/b9.jpg" },
-    { title: "Turkey Bowl", img: "src/assets/b10.jpg" },
-    { title: "Vivamos la Granja", img: "src/assets/b12.1.jpg" },
-    { title: "The Racecar Alphabet", img: "src/assets/b 12.2.jpg" },
-    { title: "Cows on a Ship", img: "src/assets/b 12.3.jpg" },
-    { title: "For Three Days", img: "src/assets/b 12.4.jpg" },
-    { title: "In Great Numbers", img: "src/assets/b15.jpg" },
-    { title: "There’s a Dragon in Your Book", img: "src/assets/b16.jpg" },
-    { title: "Meet the Family", img: "src/assets/b17.jpg" },
-    { title: "They Swim the Seas", img: "src/assets/b18.jpg" },
-    { title: "Dinosaurs with Feathers", img: "src/assets/b19.jpg" },
+   { title: "I Like the Rain", img: b0 },
+    { title: "Kevin and Katie", img: b1 },
+    { title: "Library Lion", img: b2 },
+    { title: "The Universe", img: b3 },
+    { title: "Ricky", img: b4 },
+    { title: "The Wooden Camel", img: b5 },
+    { title: "Little White Fish", img: b6 },
+    { title: "Boats Afloat", img: b7 },
+    { title: "The Moon is La Luna", img: b8 },
+    { title: "Firefighters and What They Do", img: b9 },
+    { title: "Turkey Bowl", img: b10 },
+    { title: "Vivamos la Granja", img: c1 },
+    { title: "The Racecar Alphabet", img: c2 },
+    { title: "Cows on a Ship", img: c3 },
+    { title: "For Three Days", img: c4 },
+    { title: "In Great Numbers", img: c5 },
+    { title: "There's a Dragon in Your Book", img: c6 },
+    { title: "Meet the Family", img: c7 },
+    { title: "They Swim the Seas", img: c8 },
+    { title: "Dinosaurs with Feathers", img: c9 },
   ];
 
   const handleBookClick = (index) => {

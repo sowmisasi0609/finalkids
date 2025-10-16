@@ -1,5 +1,7 @@
 import React, { useState } from "react";
 
+import youtubeVideo from "../assets/images/youtube-video.png";
+
 export default function InfoSection() {
   const [playVideo, setPlayVideo] = useState(false);
 
@@ -18,7 +20,7 @@ export default function InfoSection() {
               >
                 {/* Thumbnail Image */}
                 <img
-                  src="/src/assets/youtube-video.png"
+                  src={youtubeVideo}
                   alt="BookChat Video Thumbnail"
                   className="w-full h-full object-cover rounded-md group-hover:opacity-90 transition-all duration-300"
                 />

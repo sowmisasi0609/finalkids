@@ -4,11 +4,11 @@ import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 
 // ✅ Import your book pages from src/assets
-import page1 from "../assets/page1.png";
-import page2 from "../assets/page2.png";
-import page3 from "../assets/page3.png";
-import page4 from "../assets/page4.png";
-import page5 from "../assets/page5.png";
+import page1 from "../assets/images/page1.png";
+import page2 from "../assets/images/page2.png";
+import page3 from "../assets/images/page3.png";
+import page4 from "../assets/images/page4.png";
+import page5 from "../assets/images/page5.png";
 
 export default function BookReader() {
   const navigate = useNavigate();

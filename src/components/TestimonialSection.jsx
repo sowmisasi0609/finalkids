@@ -1,5 +1,7 @@
 import React from "react";
-
+import dailycandy from "../assets/images/dailycandy.png";
+import aarp from "../assets/images/aarp.png";
+import military from "../assets/images/military.png";
 export default function TestimonialSection() {
   return (
     <section className="grid grid-cols-1 md:grid-cols-2">
@@ -34,21 +36,21 @@ export default function TestimonialSection() {
         <div className="flex flex-wrap justify-center gap-14 items-center">
           <div className="flex items-center justify-center w-40 h-14">
             <img
-              src="/src/assets/dailycandy.png"
+              src={dailycandy}
               alt="DailyCandy"
               className="max-h-10 md:max-h-12 object-contain brightness-0 invert opacity-100"
             />
           </div>
           <div className="flex items-center justify-center w-40 h-14">
             <img
-              src="/src/assets/aarp.png"
+               src={aarp}
               alt="AARP"
               className="max-h-10 md:max-h-12 object-contain brightness-0 invert opacity-100"
             />
           </div>
           <div className="flex items-center justify-center w-40 h-14">
             <img
-              src="/src/assets/military.png"
+              src={military}
               alt="Military.com"
               className="max-h-10 md:max-h-12 object-contain brightness-0 invert opacity-100"
             />

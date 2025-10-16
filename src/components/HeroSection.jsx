@@ -2,7 +2,7 @@ import React from "react";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faPlay } from "@fortawesome/free-solid-svg-icons";
 
-
+import heroTablet from "../assets/images/hero-tablet.png";
 export default function Hero() {
   return (
     <section className="bg-[#03194F] text-white px-6 md:px-16 py-16 md:py-24 flex flex-col md:flex-row items-center justify-between overflow-hidden font-inter">
@@ -39,7 +39,7 @@ export default function Hero() {
       {/* RIGHT SIDE — Tilted Tablet Image */}
       <div className="md:w-1/2 flex justify-center md:justify-end mt-12 md:mt-0 relative">
         <img
-          src="/src/assets/hero-tablet.png"
+          src={heroTablet}
           alt="Book Chat Tablet"
           className="w-[400px] md:w-[640px] transform rotate-[8deg] translate-x-[40px] -translate-y-[10px] drop-shadow-[0_12px_30px_rgba(0,0,0,0.5)] transition-transform duration-700"
         />
